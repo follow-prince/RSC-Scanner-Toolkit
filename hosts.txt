@@ -1,0 +1,28 @@
+# RSC-scanner Hosts File
+# One host per line - supports both HTTP and HTTPS URLs
+# Lines starting with # are comments and will be ignored
+
+# Example Next.js/React Server Components applications
+# Replace these with your actual targets
+
+# With HTTPS (recommended)
+https://example.com
+https://app.example.com
+https://nextjs-app.example.com
+
+# Without protocol (will default to HTTPS)
+example.org
+www.example.org
+
+# With HTTP (if needed)
+http://localhost:3000
+http://192.168.1.100:3000
+
+# Subdomains
+https://staging.example.com
+https://dev.example.com
+https://api.example.com
+
+# Add your targets below:
+# https://your-target.com
+# https://another-target.com

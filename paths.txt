@@ -1,0 +1,19 @@
+# RSC-scanner Paths File
+# One path per line - will be tested on each host
+# Lines starting with # are comments and will be ignored
+
+# Common Next.js paths
+/_next
+/_next/data
+/api
+/api/auth
+
+# Application paths
+/dashboard
+/admin
+/login
+/app
+
+# Custom paths (add your own)
+# /custom-path
+# /another-path
